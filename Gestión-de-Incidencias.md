@@ -16,6 +16,8 @@ En caso de que el cambio pase los tests pertinentes, el tester notificará al m�
 
 Tras la resolución de cada Issue, el responsable de la misma deberá elaborar un informe en la wiki del repositorio en el que se incluya un pequeño resumen del cambio y cómo lo ha implementado.
 
+En casos de fuerza mayor,por ejemplo un error fatal, el mánager podrá realizar cambios en la rama master directamente.
+
 # Plantilla de Creación de Incidencias:
 El título de la incidencia deberá ser breve, pero deberá definir el error encontrado o la solicitud de cambio realizada. En la descripción se deberá aportar toda la información posible sobre el error, como por ejemplo datos de entrada, el mensaje de error en sí, el archivo donde se origina si no es posible colocar la traza completa del mensaje. Además, en caso de considerarlo necesario o útil, adjuntar una captura de pantalla del estado del IDE a utilizar.
 
