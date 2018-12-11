@@ -4,7 +4,7 @@ El equipo de trabajo se organizará, a través de la herramienta Trello, gratuit
 Las reuniones, en caso de no poder ser presenciales, se llevarán a cabo a través de Discord, una herramienta gratuita que permite la comunicación tanto hablada como escrita.
 
 ## Gestión documental:
-Para el mantenimiento de los documentos relacionados con el proyecto utilizaremos la wiki del repositorio del proyecto. Esto incluye el presente documento y los informes en los que se describa la solución comprobada para los distintos cambios que se han realizado en el proyecto.
+Para el mantenimiento de los documentos relacionados con el proyecto utilizaremos la wiki del repositorio del proyecto. Esto incluye el presente documento y los informes en los que se describa la solución comprobada para los distintos cambios que se han realizado en el proyecto. En el caso de los informes, éstos deberán incluir al principio de su título "Informe: " para poder identificarlos de forma más sencilla.
 
 ## Planificación de reuniones: 
 Para planificar una reunión se seguirán los siguientes pasos: 
