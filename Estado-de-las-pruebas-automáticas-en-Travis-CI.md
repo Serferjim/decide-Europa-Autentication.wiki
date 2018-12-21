@@ -1,5 +1,5 @@
 Ha continuación se muestra el estado de los estados de Travis CI para cada una de las ramas principales del repositorio:
-
+### Ramas Principales
 **master**
 
 [![Build Status](https://travis-ci.org/Serferjim/decide-Europa-Autentication.svg?branch=master)](https://travis-ci.org/Serferjim/decide-Europa-Autentication)
@@ -8,7 +8,7 @@ Ha continuación se muestra el estado de los estados de Travis CI para cada una 
 
 [![Build Status](https://travis-ci.org/Serferjim/decide-Europa-Autentication.svg?branch=integration)](https://travis-ci.org/Serferjim/decide-Europa-Autentication)
 
-Ramas de trabajo:
+### Ramas de trabajo:
 
 **serferjim**
 
