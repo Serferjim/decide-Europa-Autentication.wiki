@@ -1,5 +1,5 @@
 # Herramienta a utilizar:
-Para el control y gestión de las incidencias se utilizará la herramienta de Issues de GitHub y la herramienta de gestión de proyectos Trello.
+Para el control y gestión de las incidencias se utilizará la herramienta de Issues de GitHub y la herramienta de GitHub Projects integrada en el repositorio.
 # Protocolo a seguir:
 Cuando se vaya a producir un cambio en el software, tanto si se trata de una nueva funcionalidad como la detección de un error o una petición de un submódulo se creará una Issue utilizando la herramienta que GitHub para ello. En caso de ser una nueva funcionalidad propuesta por el equipo interno, será responsabilidad del encargado de dicha funcionalidad el crear y resolver la Issue. En caso de haberse detectado un bug de algún tipo en el código, el descubridor de dicho bug será el responsable de crearla y notificar al equipo mediante el grupo de telegram, si el descubridor no puede hacerse responsable de resolver el bug por cualquier motivo, será responsabilidad del manager del equipo asignarla. En caso de que se trate de una petición de otro módulo del proyecto, el mánager del equipo será el responsable de la creación de la Issue.
 
