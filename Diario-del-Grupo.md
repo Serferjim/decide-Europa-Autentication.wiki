@@ -33,5 +33,8 @@ Se realiza una reunión de preparación del Milestone 2 "Taller de Automatizaci�
 ## **17/12/2018**
 Se realiza la defensa del proyecto del Milestone 2.
 
+## **21/12/2018**
+Se establece que a partir de este día el grupo utilizará la herramienta de gestión de proyectos de GitHub y la herramienta de wiki también de GitHub para la gestión documental.
+
 ## **26/12/2018**
 Se realiza una reunión para organizar el trabajo pendiente y para realizar para las vacaciones de Navidad que será evaluado en el Milestone 3.
