@@ -16,3 +16,22 @@ El equipo se reúne para informar de los cambios a realizar para el Mileston del
 ## **27/11/2018**
 Se realiza una reunión previa a la defensa del Milestone para preparar la defensa.
 Tras la defensa, se procede a repartir las tareas pendientes para el siguiente Milestone.
+
+## **02/12/2018**
+Se realiza una reunión en el búnker de la facultad de Matemáticas para verificar el estado de las tareas para el siguiente Milestone.
+Se crea un correo electrónico para la autenticación en dos pasos.
+
+## **09/12/2018**
+Se detectan cambios no autorizados en la rama master del repositorio que pueden hacer peligrar la integridad del proyecto. Se convoca una reunión para hablar de ello el martes 11/12/2018
+
+## **11/12/2018**
+Se realizan tanto la reunión previamente mencionada y se revierten los cambios no autorizados de la rama master.
+
+## **16/12/2018**
+Se realiza una reunión de preparación del Milestone 2 "Taller de Automatización"
+
+## **17/12/2018**
+Se realiza la defensa del proyecto del Milestone 2.
+
+## **26/12/2018**
+Se realiza una reunión para organizar el trabajo pendiente y para realizar para las vacaciones de Navidad que será evaluado en el Milestone 3.
