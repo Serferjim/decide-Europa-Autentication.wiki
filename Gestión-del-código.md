@@ -9,7 +9,7 @@ La estructura que se seguirá en el repositorio git, será la siguiente:
 4. El equipo, podrá crear las ramas que consideren necesarias para el desarrollo de su tarea, siempre y cuando mantenga una rama principal sobre la que el responsable del repositorio pueda operar.
 
 ### Ejemplo de representación del flujo
-https://drive.google.com/file/d/1jQrFCfZ904XFi9slHh7hPORUnYTZkj9G/view?usp=sharing
+![404](https://drive.google.com/uc?id=1jQrFCfZ904XFi9slHh7hPORUnYTZkj9G)
 
 ## Normas para realizar merge con master
 Los miembros del equipo podrán hacer merge sobre sus ramas particulares y su rama principal.
