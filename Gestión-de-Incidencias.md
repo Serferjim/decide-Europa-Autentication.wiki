@@ -26,7 +26,7 @@ En caso de que se trate de una solicitud de cambio, ésta constará de un títul
 A la hora de asignarle las etiquetas, se utilizarán las etiquetas propias de GitHub y se deberá incluir al menos una de ellas, dependiendo de la naturaleza del error o cambio, y una de las creadas manualmente que indiquen la prioridad de resolución de dicha Issue. Las prioridades son las siguientes: Low, Medium, High, Critical. El criterio de elección de la prioridad queda a disposición del miembro que cree la Issue.
 
 A continuación, se muestra una captura de pantalla de un ejemplo de Issue, en este caso, un error:
-https://drive.google.com/file/d/1O3S8b_UGu3-HytQt6Yc24nv1pAKYQ7jV/view
+![404](https://drive.google.com/uc?id=1O3S8b_UGu3-HytQt6Yc24nv1pAKYQ7jV)
 
 # Diagrama de protocolo de gestión de Issues:
-https://drive.google.com/file/d/1NDnLTmO9UK5O6H0PGJW42K9ateV_ZRB8/view
+![404](https://drive.google.com/uc?id=1NDnLTmO9UK5O6H0PGJW42K9ateV_ZRB8)
