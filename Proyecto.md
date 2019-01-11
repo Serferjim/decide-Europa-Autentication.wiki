@@ -60,3 +60,21 @@ Una vez hecho esto, será necesario crear un entorno virtual para Pycharm, para 
 Tras seguir estos pasos, bastará con abrir el proyecto Decide y seleccionar en el menú "Settings" el entorno virtual previamente creado y abrir un archivo de Python cualquiera. Pycharm debería mostrar un pequeño mensaje en color amarillo en la parte superior del editor indicando que se ha detectado el archivo "requirements.txt" y si queremos instalar las librerías descritas en él. Pulsando en la opción de "Install" Pycharm se encargará sólo de buscar e instalar las librerías en el entorno virtual que habíamos creado con anterioridad.
 En caso de que no se muestre el mensaje anterior, habrá que navegar desde la consola de Pycharm hasta la carpeta donde se encuentra el archivo "requirements.txt" y ejecutar el siguiente comando:
 `pip install -r requirements.txt`
+
+# Gestión de Incidencias
+El proceso de gestión de incidencias internas del equipo de desarrollo se explica detalladamente en este [enlace](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Gesti%C3%B3n-de-Incidencias).
+Para la gestión de incidencias provenientes de otro módulo de Decide se publicará una Issue primero en el fork de la organización creada para labores de organización de Decide-Europa, posteriormente se procede a crear una Issue en el repositorio propio del equipo siguiendo el procedimiento anterior. [Enlace a las incidencias de Decide-Europa](https://github.com/decide-europa/decide-europa/issues).
+
+# Gestión de la Depuración
+## Gestión del código
+Para este apartado se ha desarrollado el siguiente procedimiento descrito en este [enlace](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Gesti%C3%B3n-del-c%C3%B3digo).
+
+## Gestión de la construcción e integración continua
+
+## Gestión de liberaciones, despliegue y entregas
+
+## Mapa de herramientas
+
+## Ejercicio de propuesta de cambio
+
+## Conclusiones y trabajo futuro
