@@ -11,7 +11,7 @@ Se realiza la primera reunión del equipo donde se establecen las herramientas a
 Se organiza una reunión en la que se aclaran los conceptos de cómo se estructurará la organización que dirigirá el proyecto global.
 
 ## **25/11/2018**
-El equipo se reúne para informar de los cambios a realizar para el Mileston del 27/11/2018.
+El equipo se reúne para informar de los cambios a realizar para el Milestone del 27/11/2018.
 
 ## **27/11/2018**
 Se realiza una reunión previa a la defensa del Milestone para preparar la defensa.
