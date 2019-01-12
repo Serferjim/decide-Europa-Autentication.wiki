@@ -46,7 +46,9 @@ recursive-include authentication *
 -decide-Europa-Autentication/LICENSE (con la que se considere oportuna)
 
 esto archivos no se añadirán al script final si no se añaden en el  manifest:
+
 recursive-include README.rst *
+
 recursive-include LICENCE *
 
 ### EL SIGUIENTE COMANDO GENERA LA APP INSTALABLE 
