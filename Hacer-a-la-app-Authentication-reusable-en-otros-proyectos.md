@@ -40,10 +40,9 @@ setup(
 
 recursive-include authentication *
 
-### Archivos recomendables a añadir:
-
-## decide-Europa-Autentication/README.rst (con breve descripción de la app)
-## decide-Europa-Autentication/LICENSE (con la que se considere oportuna)
+## Archivos recomendables a añadir:
+-decide-Europa-Autentication/README.rst (con breve descripción de la app)
+-decide-Europa-Autentication/LICENSE (con la que se considere oportuna)
 esto archivos no se añadirán al script final si no se añaden en el  manifest:
 recursive-include README.rst *
 recursive-include LICENCE *
