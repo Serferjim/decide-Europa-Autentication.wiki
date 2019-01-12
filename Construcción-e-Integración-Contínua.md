@@ -1,3 +1,34 @@
+## Información general
+Para el correcto uso de Travis se ha utilizado el archivo `.travis.yml` que contiene el siguiente código:
+```
+language: python
+
+python: 
+- "3.6"
+env: 
+- DJANGO=2.0 DB=postgres
+
+before_install: 
+- cd decide
+install: 
+- pip install -r ../requirements.txt
+script: 
+- python manage.py test
+services:
+  - postgresql
+addons:
+  postgresql: "9.6"
+global:
+  - PGPORT=5432
+
+before_script:
+ - cp local_settings.travis.py local_settings.py
+ - psql -c "create user decide with password 'decide'" 
+ - psql -c "create database decide owner decide"
+ - python manage.py makemigrations
+ - python manage.py migrate
+```
+## Estado de las ramas principales del proyecto
 Ha continuación se muestra el estado de los estados de Travis CI para cada una de las ramas principales del repositorio:
 ### Ramas Principales
 **master**
