@@ -70,7 +70,7 @@ Para la gestión de incidencias provenientes de otro módulo de Decide se public
 Para este apartado se ha desarrollado el siguiente procedimiento descrito en este [enlace](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Gesti%C3%B3n-del-c%C3%B3digo).
 
 ## Gestión de la construcción e integración continua
-
+Para la integración continua del proyecto se ha utilizado la herramienta [Travis CI](https://travis-ci.org/) para ejecutar las pruebas pertinentes al proyecto. Para más detalle consultar este [enalce](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Estado-de-las-pruebas-autom%C3%A1ticas-en-Travis-CI).
 ## Gestión de liberaciones, despliegue y entregas
 
 ## Mapa de herramientas
