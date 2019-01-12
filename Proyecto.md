@@ -15,7 +15,7 @@ Decide Europa es una aplicación web destinada a realizar votaciones mediante vo
 * Mixnet: es el encargado de la parte criptográfica del sistema.
 * Postprocesado: este módulo realiza el recuento de los votos y genera un resultado de cada votación.
 * Visualizer: se encarga de visualizar los resultados emitidos por Postprocesado.
-https://github.com/Serferjim/decide-Europa-Autentication/wiki/Informe:-Registro-y-Autenticaci%C3%B3n-en-2-pasos
+
 En este proyecto, trabajamos sobre el módulo de Authentication. Los cambios introducidos en este módulo son los siguientes:
 
 * Registro de usuario
