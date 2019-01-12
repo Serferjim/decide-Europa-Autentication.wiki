@@ -77,5 +77,6 @@ Para ver el proceso de cómo se ha generado el entregable ver el siguiente [enal
 ## Mapa de herramientas
 
 ## Ejercicio de propuesta de cambio
-
+Para el ejemplo de propuesta de cambio se muestra el correspondiente a la Issue [#9: Login mediante email](https://github.com/Serferjim/decide-Europa-Autentication/issues/9) en la cual se implementa la autenticación en dos pasos mediante el envío de un código por correo que deberá ser introducido el la página antes de hacer login. El informe correspondiente es [éste](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Informe:-Hacer-a-la-app-Authentication-reusable-en-otros-proyectos).
 ## Conclusiones y trabajo futuro
+Como trabajo futuro se plantea implementar las funcionalidades de las Issues cerradas por falta de tiempo.
