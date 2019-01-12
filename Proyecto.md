@@ -73,10 +73,10 @@ Para este apartado se ha desarrollado el siguiente procedimiento descrito en est
 Para la integración continua del proyecto se ha utilizado la herramienta [Travis CI](https://travis-ci.org/) para ejecutar las pruebas pertinentes al proyecto. Para más detalle sobre la configuración de este proyecto consultar este [enlace](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Construcci%C3%B3n-e-Integraci%C3%B3n-Cont%C3%ADnua).
 ## Gestión de liberaciones, despliegue y entregas
 Para desplegar la aplicación se ha utilizado la herramienta Heroku [Poner enlace a la aplicación desplegada]. Respecto a la generación de entregables, se nos llamó la atención en el Milestone 2, por lo que sólo existe un entregable ejecutable para todo el proyecto siendo la última versión del mismo.
-Para ver el proceso de cómo se ha generado el entregable ver el siguiente [enalce](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Informe:-Registro-y-Autenticaci%C3%B3n-en-2-pasos).
+Para ver el proceso de cómo se ha generado el entregable ver el siguiente [enalce](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Informe:-Hacer-a-la-app-Authentication-reusable-en-otros-proyectos).
 ## Mapa de herramientas
 
 ## Ejercicio de propuesta de cambio
-Para el ejemplo de propuesta de cambio se muestra el correspondiente a la Issue [#9: Login mediante email](https://github.com/Serferjim/decide-Europa-Autentication/issues/9) en la cual se implementa la autenticación en dos pasos mediante el envío de un código por correo que deberá ser introducido el la página antes de hacer login. El informe correspondiente es [éste](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Informe:-Hacer-a-la-app-Authentication-reusable-en-otros-proyectos).
+Para el ejemplo de propuesta de cambio se muestra el correspondiente a la Issue [#9: Login mediante email](https://github.com/Serferjim/decide-Europa-Autentication/issues/9) en la cual se implementa la autenticación en dos pasos mediante el envío de un código por correo que deberá ser introducido el la página antes de hacer login. El informe correspondiente es [éste](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Informe:-Registro-y-Autenticaci%C3%B3n-en-2-pasos).
 ## Conclusiones y trabajo futuro
 Como trabajo futuro se plantea implementar las funcionalidades de las Issues cerradas por falta de tiempo.
