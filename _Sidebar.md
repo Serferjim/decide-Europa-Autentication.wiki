@@ -1,5 +1,5 @@
 * [Home](https://github.com/Serferjim/decide-Europa-Autentication/wiki)
-* [Estado de las pruebas automáticas en Travis CI](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Estado-de-las-pruebas-autom%C3%A1ticas-en-Travis-CI)
+* [Construcción e Integración Contínua](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Construcci%C3%B3n-e-Integraci%C3%B3n-Cont%C3%ADnua)
 * [Gestión de Incidencias](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Gesti%C3%B3n-de-Incidencias)
 * [Gestión de Código](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Gesti%C3%B3n-del-c%C3%B3digo)
 * [Plan de Comunciaciones Interno](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Plan-de-comunicaciones-interno)
