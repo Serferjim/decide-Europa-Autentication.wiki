@@ -1,6 +1,6 @@
 ## Configuracion necesaria
 
-## decide-Europa-Autentication/setup.py
+## decide-Europa-Autentication/setup.py con el contenido:
 
 import os
 from setuptools import find_packages, setup
