@@ -72,7 +72,7 @@ Para este apartado se ha desarrollado el siguiente procedimiento descrito en est
 ## Gestión de la construcción e integración continua
 Para la integración continua del proyecto se ha utilizado la herramienta [Travis CI](https://travis-ci.org/) para ejecutar las pruebas pertinentes al proyecto. Para más detalle sobre la configuración de este proyecto consultar este [enlace](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Estado-de-las-pruebas-autom%C3%A1ticas-en-Travis-CI).
 ## Gestión de liberaciones, despliegue y entregas
-
+Para desplegar la aplicación se ha utilizado la herramienta Heroku [Poner enlace a la aplicación desplegada]. Respecto a la generación de entregables, se nos llamó la atención en el Milestone 2, por lo que sólo existe un entregable ejecutable para todo el proyecto siendo la última versión del mismo.
 ## Mapa de herramientas
 
 ## Ejercicio de propuesta de cambio
