@@ -80,3 +80,8 @@ Para ver el proceso de cómo se ha generado el entregable ver el siguiente [enla
 Para el ejemplo de propuesta de cambio se muestra el correspondiente a la Issue [#9: Login mediante email](https://github.com/Serferjim/decide-Europa-Autentication/issues/9) en la cual se implementa la autenticación en dos pasos mediante el envío de un código por correo que deberá ser introducido el la página antes de hacer login. El informe correspondiente es [éste](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Informe:-Registro-y-Autenticaci%C3%B3n-en-2-pasos).
 ## Conclusiones y trabajo futuro
 Como trabajo futuro se plantea implementar las funcionalidades de las Issues cerradas por falta de tiempo.
+A saber:
+* [#35 Autenticación mediante Telegram](https://github.com/Serferjim/decide-Europa-Autentication/issues/35)
+* [#34 Autenticación mediante Redes Sociales](https://github.com/Serferjim/decide-Europa-Autentication/issues/34)
+* [#33 Autenticación mediante Gmail](https://github.com/Serferjim/decide-Europa-Autentication/issues/33)
+* [#32 Autenticación mediante certificado](https://github.com/Serferjim/decide-Europa-Autentication/issues/32)
