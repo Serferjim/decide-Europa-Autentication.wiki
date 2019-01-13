@@ -24,7 +24,7 @@ En este proyecto, trabajamos sobre el módulo de Authentication. Los cambios int
   * Para esta funcionalidad también se ha implementado un sistema que bloquee la cuenta durante unos segundos en caso de que se realicen varios intentos de login fallidos.
 * Autenticación en dos pasos
   * Esta funcionalidad hace que loguearse en la aplicación requiera de la introducción de un código enviado al email del usuario, el login de admin no se ve afectado por esta modificación.
-* El módulo de Mixnet solicitó que los métodos implementados en sus modificaciones sólo pudiesen acceder los usuarios que estuviesen logueados en la aplicación.
+* El módulo de Mixnet solicitó que los métodos implementados en sus modificaciones sólo pudiesen acceder los usuarios que estuviesen logueados en la aplicación. Debido a graves problemas técnicos durante la integración entre módulos esta modificación finalmente no se realizó.
 
 Además de estas modificaciones se ha trabajado en una navegabilidad del sistema sencilla y en el estilo CSS de la aplicación.
 
@@ -72,13 +72,15 @@ Para este apartado se ha desarrollado el siguiente procedimiento descrito en est
 ## Gestión de la construcción e integración continua
 Para la integración continua del proyecto se ha utilizado la herramienta [Travis CI](https://travis-ci.org/) para ejecutar las pruebas pertinentes al proyecto. Para más detalle sobre la configuración de este proyecto consultar este [enlace](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Construcci%C3%B3n-e-Integraci%C3%B3n-Cont%C3%ADnua).
 ## Gestión de liberaciones, despliegue y entregas
-Para desplegar la aplicación se ha utilizado la herramienta Heroku [Poner enlace a la aplicación desplegada]. Respecto a la generación de entregables, se nos llamó la atención en el Milestone 2, por lo que sólo existe un entregable ejecutable para todo el proyecto siendo la última versión del mismo.
+Para desplegar la aplicación se ha planteado utilizar la herramienta Heroku. Sin embargo, debido a problemas que fuimos incapaces de resolver la aplicación se desplegaba pero no funcionaban ni las funcionalidades del proyecto base de Decide. Respecto a la generación de entregables, se nos llamó la atención en el Milestone 2, por lo que sólo existe un entregable ejecutable para todo el proyecto siendo la última versión del mismo.
 Para ver el proceso de cómo se ha generado el entregable ver el siguiente [enlace](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Informe:-Hacer-a-la-app-Authentication-reusable-en-otros-proyectos).
 ## Mapa de herramientas
 
 ## Ejercicio de propuesta de cambio
 Para el ejemplo de propuesta de cambio se muestra el correspondiente a la Issue [#9: Login mediante email](https://github.com/Serferjim/decide-Europa-Autentication/issues/9) en la cual se implementa la autenticación en dos pasos mediante el envío de un código por correo que deberá ser introducido el la página antes de hacer login. El informe correspondiente es [éste](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Informe:-Registro-y-Autenticaci%C3%B3n-en-2-pasos).
 ## Conclusiones y trabajo futuro
+En este trabajo hemos aprendido ha utilizar diversas herramientas que se suelen usar en un entorno laboral real cómo GitHub, Travis y Heroku. También hemos sido conscientes de la dificultad a la hora de coordinarnos con otros grupos e incluso entre nosotros debido a pequeños desentendidos en los cambios propuestos. Además, debido a que tratamos de integrar todo el trabajo realizado en una sola subida al repositorio de la organización nos hemos dado cuenta de lo complicado que es resolver los conflictos tan grandes que surgieron a la hora de intentar integrar los cambios, que finalmente no conseguimos resolver y decidimos abandonar la integración con otros submódulos.
+
 Como trabajo futuro se plantea implementar las funcionalidades de las Issues cerradas por falta de tiempo.
 A saber:
 * [#35 Autenticación mediante Telegram](https://github.com/Serferjim/decide-Europa-Autentication/issues/35)
