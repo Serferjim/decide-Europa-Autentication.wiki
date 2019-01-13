@@ -18,6 +18,9 @@ En la rama ”Integration”, se llevarán a cabo las pruebas tras la integraci�
 Una vez que “Integration”, esté estable, con todas las partes de las ramas del equipo, y con alguna funcionalidad agregada, se realizará un merge de “Integration” a “Master”.
 Cuando el “Master” esté estable, antes de los milestones impuestos por la asignatura, se creará un tag release con la versión estable del código en ese momento.
 
+## Cuando se vaya a subir cambios al fork de Decide Europa
+Cuando se pretenda integrar nuestros cambios a Decide Europa o cuando necesitemos traernos cambios desde ese repositorio, se seguirá [este procedimiento](https://github.com/decide-europa/decide-europa/wiki/Documento-Gesti%C3%B3n-Decide-Europa).
+
 ## Normas de commit y push
 Los commits producidos, en las ramas de desarrollo perteneciente a los miembros del equipo, se realizarán sobre modificaciones específicas, claramente describibles en su título, y con un texto más detallado en su descripción, realizando los commits que consideren necesarios.
 Si se realizan commits, independientemente del número, siendo el mínimo uno, al menos, se realizará un push al finalizar el día.
