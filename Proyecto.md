@@ -76,7 +76,13 @@ Para desplegar la aplicación se ha planteado utilizar la herramienta Heroku. Si
 Para ver el proceso de cómo se ha generado el entregable ver el siguiente [enlace](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Informe:-Hacer-a-la-app-Authentication-reusable-en-otros-proyectos).
 ## Mapa de herramientas
 ![404](https://drive.google.com/uc?id=1h9yoZMkY_nAl_eBrkjQbQR2uaFD3yWjU)
-AAAAAAAAAAAAA
+
+Como puede observarse, las herramientas integradas para el desarrollo de este proyecto son Travis CI, GitHub, Heroku, Python y Django.
+
+* Travis CI: es la herramienta encargada de gestionar la construcción continúa, cada vez que se hace un push al repositorio de GitHub, contruye automáticamente un entorno virtual y prueba todos los tests que halla programados en la aplicación.
+* GitHub: utilizada para la gestión del código fuente y como herramienta de planificación del proyecto.
+* Heroku: es la herramienta encargada del despliegue de la aplicación de Decide.
+* Python y Django: son el lenguaje de programación y framework elegidos para el desarrollo de este proyecto.
 ## Ejercicio de propuesta de cambio
 Para el ejemplo de propuesta de cambio se muestra el correspondiente a la Issue [#9: Login mediante email](https://github.com/Serferjim/decide-Europa-Autentication/issues/9) en la cual se implementa la autenticación en dos pasos mediante el envío de un código por correo que deberá ser introducido el la página antes de hacer login. El informe correspondiente es [éste](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Informe:-Registro-y-Autenticaci%C3%B3n-en-2-pasos).
 ## Conclusiones y trabajo futuro
