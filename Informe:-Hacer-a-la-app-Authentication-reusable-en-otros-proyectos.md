@@ -1,64 +1,23 @@
-## Configuracion necesaria
+## 1. La reusabilidad
 
-## decide-Europa-Autentication/setup.py con el contenido:
+Requiere mucho trabajo diseñar, crear, probar y mantener una aplicación web. Muchos proyectos de Python y Django comparten problemas comunes.
 
-import os
-from setuptools import find_packages, setup
+## 2. Instalación previa
 
-with open(os.path.join(os.path.dirname(__file__), 'README.rst')) as readme:
-    README = readme.read()
+Vamos a utilizar setuptools para generar nuestro paquete instalable
+**pip install setuptools**
 
-os.chdir(os.path.normpath(os.path.join(os.path.abspath(__file__), os.pardir)))
+## 3. Empaquetar la app
 
-setup(
-    name='decide-Europa-Autentication',
-    version='0.1',
-    packages=find_packages(),
-    include_package_data=True,
-    license='BSD License',  # example license
-    description='A simple Django app to conduct Web-based polls.',
-    long_description=README,
-    url='https://www.example.com/',
-    author='Your Name',
-    author_email='yourname@example.com',
-    classifiers=[
-        'Environment :: Web Environment',
-        'Framework :: Django',
-        'Framework :: Django :: 2.0',  # replace "X.Y" as appropriate
-        'Intended Audience :: Developers',
-        'License :: OSI Approved :: BSD License',  # example license
-        'Operating System :: OS Independent',
-        'Programming Language :: Python',
-        'Programming Language :: Python :: 3.5',
-        'Programming Language :: Python :: 3.6',
-        'Topic :: Internet :: WWW/HTTP',
-        'Topic :: Internet :: WWW/HTTP :: Dynamic Content',
-    ],
-)
+Se ha generado el archivo README.rst con una descripción del funcionamiento de la app authentication
 
-## decide-Europa-Autentication/MANIFEST.in con el contenido a añadir:
+Se ha generado el archivo setup.py que proporciona al sistema información detallada sobre cómo compilar e instalar la aplicación.
 
-recursive-include authentication *
+Para incluir archivos adicionales, como plantillas, se ha generado un archivo MANIFEST.in
 
-## Archivos recomendables a añadir:
--decide-Europa-Autentication/README.rst (con breve descripción de la app)
+Generamos el paquete en el directorio dist:
+**python setup.py sdist**
 
--decide-Europa-Autentication/LICENSE (con la que se considere oportuna)
+## 4. Usar el paquete
 
-esto archivos no se añadirán al script final si no se añaden en el  manifest:
-
-recursive-include README.rst *
-
-recursive-include LICENCE *
-
-### EL SIGUIENTE COMANDO GENERA LA APP INSTALABLE 
-python setup.py sdist
-
-Esto crea un directorio llamado dist y crea su nuevo paquete,
-
-### Para instalar el paquete:
-pip install --user decide-Europa-Autentication-0.1.tar.gz
-
-
-
-
+**pip install --user appName.tar.gz**
