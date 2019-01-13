@@ -38,3 +38,9 @@ Se establece que a partir de este día el grupo utilizará la herramienta de ges
 
 ## **26/12/2018**
 Se realiza una reunión para organizar el trabajo pendiente y para realizar para las vacaciones de Navidad que será evaluado en el Milestone 3.
+
+## **11/01/2019**
+Se convoca una reunión para el día 12/01/2019 para terminar el trabajo y realizar la integración con el resto de submódulos.
+
+## **12/01/2019**
+Se terminan los cambios propuestos para el proyecto, pero debido a dificultades técnicas que no pudieron resolverse el equipo de trabajo decidió descartar la integración con el resto de submódulos del proyecto debido a la falta de tiempo.
