@@ -73,7 +73,11 @@ Para este apartado se ha desarrollado el siguiente procedimiento descrito en est
 Para la integración continua del proyecto se ha utilizado la herramienta [Travis CI](https://travis-ci.org/) para ejecutar las pruebas pertinentes al proyecto. Para más detalle sobre la configuración de este proyecto consultar este [enlace](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Construcci%C3%B3n-e-Integraci%C3%B3n-Cont%C3%ADnua).
 ## Gestión de liberaciones, despliegue y entregas
 Para desplegar la aplicación se ha planteado utilizar la herramienta Heroku. Sin embargo, debido a problemas que fuimos incapaces de resolver la aplicación se desplegaba pero no funcionaban ni las funcionalidades del proyecto base de Decide. Respecto a la generación de entregables, se nos llamó la atención en el Milestone 2, por lo que sólo existe un entregable ejecutable para todo el proyecto siendo la última versión del mismo.
-Para ver el proceso de cómo se ha generado el entregable ver el siguiente [enlace](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Informe:-Hacer-a-la-app-Authentication-reusable-en-otros-proyectos).
+Para ver el proceso de cómo se ha generado el entregable ver el siguiente [enlace](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Informe:-Hacer-a-la-app-Authentication-reusable-en-otros-proyectos). Una vez generado el entregable se procederá a realizar una release utilizando la herramienta de GitHub para ello.
+
+EL nombrado de los entregables se realizará de la siguiente forma "Decide-Europa-Authentication_v.X.Y", donde X corresponde a la versión del entregable e Y a la subversión del mismo.
+
+Dada la naturaleza del proyecto, consideramos que la mejor licencia a elegir es la conocida como Copyleft.
 ## Mapa de herramientas
 ![404](https://drive.google.com/uc?id=1h9yoZMkY_nAl_eBrkjQbQR2uaFD3yWjU)
 
