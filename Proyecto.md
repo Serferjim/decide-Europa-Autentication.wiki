@@ -79,7 +79,8 @@ EL nombrado de los entregables se realizará de la siguiente forma "Decide-Europ
 
 Dada la naturaleza del proyecto, consideramos que la mejor licencia a elegir es la conocida como Copyleft.
 ## Mapa de herramientas
-![404](https://drive.google.com/uc?id=1h9yoZMkY_nAl_eBrkjQbQR2uaFD3yWjU)
+![404](https://drive.google.com/uc?id=1h9yoZMkY_nAl_eBrkjQbQR2uaFD3yWjU) 
+> Imagen 1: Mapa de herramientas.
 
 Como puede observarse, las herramientas integradas para el desarrollo de este proyecto son Travis CI, GitHub, Heroku, Python y Django.
 
