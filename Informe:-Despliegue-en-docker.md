@@ -23,3 +23,9 @@ Pulse el número de la opción a seleccionar
 </pre>
 
 Dicho simple menú facilita el poder realizar el despliegue y las probar la aplicación de forma rápida y sencilla.
+
+Para poder usar el menú, este se deberá encontrar en la raíz del proyecto y ser ejecudato por consola con la instrucción:
+
+<pre>$ python3 Menu.py
+
+</pre>
