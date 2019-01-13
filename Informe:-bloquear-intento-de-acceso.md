@@ -1,5 +1,5 @@
 ## 1. Instalacion
-Axes es una forma fácil que provee a django de las herramientas necesarias para controlar los intentos de acceso a a la aplicación para el sistema de login del adminisrador y de los usuarios
+Axes es una forma fácil que provee a django de las herramientas necesarias para controlar los intentos de acceso a a la aplicación para el sistema de login del administrador y de los usuarios
 **$ pip install django-axes**
 
 ## 2. Configuracion
