@@ -18,7 +18,7 @@ Tras la resolución de cada Issue, el responsable de la misma deberá elaborar u
 
 En casos de fuerza mayor, por ejemplo un error fatal, el mánager podrá realizar cambios en la rama master directamente.
 
-# Plantilla de Creación de Incidencias:
+## Plantilla de Creación de Incidencias:
 El título de la incidencia deberá ser breve, pero deberá definir el error encontrado o la solicitud de cambio realizada. En la descripción se deberá aportar toda la información posible sobre el error, como por ejemplo datos de entrada, el mensaje de error en sí, el archivo donde se origina si no es posible colocar la traza completa del mensaje. Además, en caso de considerarlo necesario o útil, adjuntar una captura de pantalla del estado del IDE a utilizar.
 
 En caso de que se trate de una solicitud de cambio, ésta constará de un título ilustrativo y una descripción lo más detallada posible de dicho cambio, incluyendo tanto parámetros de entrada y como de salida en caso de que fuesen necesarios.
@@ -27,6 +27,7 @@ A la hora de asignarle las etiquetas, se utilizarán las etiquetas propias de Gi
 
 A continuación, se muestra una captura de pantalla de un ejemplo de Issue, en este caso, un error:
 ![404](https://drive.google.com/uc?id=1O3S8b_UGu3-HytQt6Yc24nv1pAKYQ7jV)
-
-# Diagrama de protocolo de gestión de Issues:
+> Imagen 1: Plantilla de creación de incidencias
+## Diagrama de protocolo de gestión de Issues:
 ![404](https://drive.google.com/uc?id=1NDnLTmO9UK5O6H0PGJW42K9ateV_ZRB8)
+> Imagen 2: Diagrama de gestión de incidencias
