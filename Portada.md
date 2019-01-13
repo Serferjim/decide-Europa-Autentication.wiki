@@ -13,3 +13,6 @@
 * [Diario del grupo](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Diario-del-Grupo)
 * [Documentación del proyecto](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Proyecto)
 * [Plan de comunicaciones internas](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Plan-de-comunicaciones-interno)
+* [Gestión del código](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Gesti%C3%B3n-del-c%C3%B3digo)
+* [Gestión de incidencias](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Gesti%C3%B3n-de-Incidencias)
+* [Construcción e Integración Contínua](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Construcci%C3%B3n-e-Integraci%C3%B3n-Cont%C3%ADnua)
