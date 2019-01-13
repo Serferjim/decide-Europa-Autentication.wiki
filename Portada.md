@@ -2,7 +2,7 @@
 ## Grupo 1
 ## ID Opera: 113
 ## Miembros del grupo
-* [Campos Romero, Miguel](https://github.com/mjack3) 4
+* [Campos Romero, Miguel](https://github.com/mjack3) 5
 * [Fernández Jiménez, Sergio](https://github.com/Serferjim) 5
 * [Intriago Ponce, Jhosue Ider](https://github.com/jhointpon) 5
 * [Lopez Carnicer, Jose Manuel](https://github.com/McAllisterDTur) 5
