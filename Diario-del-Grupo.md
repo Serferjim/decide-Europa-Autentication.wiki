@@ -34,10 +34,14 @@ Se realiza una reunión de preparación del Milestone 2 "Taller de Automatizaci�
 Se realiza la defensa del proyecto del Milestone 2.
 
 ## **21/12/2018**
+Se produce una reunión con los coordinadores de grupo de Decide-Europa, sólo faltó el coordinador de Voting. En dicha reunión que establecieron que archivos podrían dar conflicto a la hora de integrar los repositorios al padre y de como solucionarlos en caso de producirse.
 Se establece que a partir de este día el grupo utilizará la herramienta de gestión de proyectos de GitHub y la herramienta de wiki también de GitHub para la gestión documental.
 
 ## **26/12/2018**
 Se realiza una reunión para organizar el trabajo pendiente y para realizar para las vacaciones de Navidad que será evaluado en el Milestone 3.
+
+## **02/01/2019**
+Se produce una reunión de los coordinadores de grupo de Decide-Europa, faltando sólo el de Voting. Se especifica como realizar los pull request entre los repositorios, tanto desde los hijos al padre como del padre al hijo.
 
 ## **11/01/2019**
 Se convoca una reunión para el día 12/01/2019 para terminar el trabajo y realizar la integración con el resto de submódulos.
