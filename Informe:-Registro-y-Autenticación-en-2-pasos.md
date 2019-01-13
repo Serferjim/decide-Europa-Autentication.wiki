@@ -53,9 +53,13 @@ Al acceder a la URL de logout, host:port/authentication/logout-session/, el sist
 Para que el sistema pudiera enviar los emails adecuadamente, se han debido de añadir parámetros adicionales, los cuales son:
 
 EMAIL_USE_TLS -> debe aparecer como 'True'.
+
 EMAIL_HOST -> indica el servidor de correo que se usa para enviar los emails. En este caso, es el servidor 'smtp.gmail.com', que se corresponde con el servicio de Gmail.
+
 EMAIL_PORT -> debe ser 587.
+
 EMAIL_HOST_USER -> El nombre de usuario empleado para la autenticación del emisor en el servidor de correo, Gmail en este caso. En la implementación dada se obtiene de un fichero 'emails.txt', mediante un script de Python llamado 'leerFichero.py'.
+
 EMAIL_HOST_PASSWORD -> La contraseña empleada para la autenticación del emisor en el servidor de correo, Gmail en este caso. En la implementación dada se obtiene de un fichero 'emails.txt', mediante un script de Python llamado 'leerFichero.py'.
 
     · 
