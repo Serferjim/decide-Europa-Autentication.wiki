@@ -10,7 +10,7 @@ La estructura que se seguirá en el repositorio git, será la siguiente:
 
 ### Ejemplo de representación del flujo
 ![404](https://drive.google.com/uc?id=1jQrFCfZ904XFi9slHh7hPORUnYTZkj9G)
-
+> Imagen 1: Diagrama de flujo
 ## Normas para realizar merge con master
 Los miembros del equipo podrán hacer merge sobre sus ramas particulares y su rama principal.
 El responsable del repositorio se encargará de operar sobre “Integration” y “Master”, creando los merges necesarios entre las ramas principales del resto del equipo a “Integration”.
