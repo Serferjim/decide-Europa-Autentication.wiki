@@ -68,4 +68,6 @@ Adicionalmente, se han añadido los siguientes modelos de datos:
 
 **UserStatus** -> registra el estado de los usuarios en el sistema. Almacena tanto al usuario como a una cadena que indica su estado en el sistema. Los estados pueden ser, 'ACTIVE', 'RECENTLY_REGISTERED', o 'LOCKED'. 'ACTIVE' indica que se puede usar la cuenta, 'RECENTLY_REGISTERED' indica que la cuenta no se puede usar debido a que el usuario debe activarla, 'LOCKED' se reserva para indicar que la cuenta del usuario ha sido bloqueada por otro usuario.
 
-Por último, cabe destacar que, aunque al autenticarse un usuario se generan tanto un objeto de tipo Token como una variable de sesión, el sistema emplea la variable sesión para comprobar a qué secciones del sistema puede acceder el usuario.
+También cabe destacar que, aunque al autenticarse un usuario se generan tanto un objeto de tipo Token como una variable de sesión, el sistema emplea la variable sesión para comprobar a qué secciones del sistema puede acceder el usuario.
+
+Por último, los tests de esta funcionalidad no recogen el envío del email con el código debido a que daría problemas al ejecutarlos en Travis, al no poderse disponer de los datos de la cuenta de Gmail compartida por el equipo de trabajo en Travis por motivos de confidencialidad.
