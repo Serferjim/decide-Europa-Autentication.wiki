@@ -12,17 +12,25 @@ INSTALLED_APPS = (
 )
 
 AUTHENTICATION_BACKENDS = [
+
     'axes.backends.AxesModelBackend',
+
     ...
 ]
 
 ## 3. Problemas de cache
 CACHES = {
+
     'default': {
+
         'BACKEND': 'django.core.cache.backends.locmem.LocMemCache',
+
     },
+
     'axes_cache': {
+
         'BACKEND': 'django.core.cache.backends.dummy.DummyCache',
+
     }
 }
 
