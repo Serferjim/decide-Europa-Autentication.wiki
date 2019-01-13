@@ -11,3 +11,5 @@
 * [Repositorio](https://github.com/Serferjim/decide-Europa-Autentication)
 * [Informes](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Informes)
 * [Diario del grupo](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Diario-del-Grupo)
+* [Documentación del proyecto](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Proyecto)
+* [Plan de comunicaciones internas](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Plan-de-comunicaciones-interno)
