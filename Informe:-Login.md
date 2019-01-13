@@ -21,4 +21,4 @@ TEMPLATES = [
 
 ## 3. Logout
 
-suficiente con proporcional el enlace **url 'logout'** e indicar a donde redireccionar con REDIRECT_URL_LOGOUT desde setting.py
+suficiente con proporcional el enlace **url 'logout'** e indicar a donde redireccionar con LOGOUT_REDIRECT_URL desde setting.py
