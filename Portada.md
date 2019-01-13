@@ -9,5 +9,5 @@
 * [Pino Jiménez, Pablo](https://github.com/Pablo-Pino)
 ## Enlaces de interés
 * [Repositorio](https://github.com/Serferjim/decide-Europa-Autentication)
-* Enlace a la aplicación desplegada
 * [Informes](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Informes)
+* [Diario del grupo](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Diario-del-Grupo)
