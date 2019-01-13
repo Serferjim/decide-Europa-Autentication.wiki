@@ -18,3 +18,7 @@ TEMPLATES = [
         'DIRS': [os.path.join(BASE_DIR, 'templates')],
         ...
     },
+
+## 3. Logout
+
+suficiente con proporcional el enlace **url 'logout'** e indicar a donde redireccionar con REDIRECT_URL_LOGOUT desde setting.py
