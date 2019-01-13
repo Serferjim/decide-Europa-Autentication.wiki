@@ -52,14 +52,21 @@ Al acceder a la URL de logout, host:port/authentication/logout-session/, el sist
 
 Para que el sistema pudiera enviar los emails adecuadamente, se han debido de añadir parámetros adicionales, los cuales son:
 
-EMAIL_USE_TLS -> debe aparecer como 'True'.
+**EMAIL_USE_TLS** -> debe aparecer como 'True'.
 
-EMAIL_HOST -> indica el servidor de correo que se usa para enviar los emails. En este caso, es el servidor 'smtp.gmail.com', que se corresponde con el servicio de Gmail.
+**EMAIL_HOST** -> indica el servidor de correo que se usa para enviar los emails. En este caso, es el servidor 'smtp.gmail.com', que se corresponde con el servicio de Gmail.
 
-EMAIL_PORT -> debe ser 587.
+**EMAIL_PORT** -> debe ser 587.
 
-EMAIL_HOST_USER -> El nombre de usuario empleado para la autenticación del emisor en el servidor de correo, Gmail en este caso. En la implementación dada se obtiene de un fichero 'emails.txt', mediante un script de Python llamado 'leerFichero.py'.
+**EMAIL_HOST_USER** -> El nombre de usuario empleado para la autenticación del emisor en el servidor de correo, Gmail en este caso. En la implementación dada se obtiene de un fichero 'emails.txt', mediante un script de Python llamado 'leerFichero.py'.
 
-EMAIL_HOST_PASSWORD -> La contraseña empleada para la autenticación del emisor en el servidor de correo, Gmail en este caso. En la implementación dada se obtiene de un fichero 'emails.txt', mediante un script de Python llamado 'leerFichero.py'.
+**EMAIL_HOST_PASSWORD** -> La contraseña empleada para la autenticación del emisor en el servidor de correo, Gmail en este caso. En la implementación dada se obtiene de un fichero 'emails.txt', mediante un script de Python llamado 'leerFichero.py'.
 
-    · 
+Adicionalmente, se han añadido los siguientes modelos de datos:
+
+**TwoStepsAuth** -> registra las peticiones de activación de cuenta y las de autenticación en el sistema. Almacena tanto el usuario que ha realizado la petición como el código que se le envía al usuario mediante email para que pueda autenticarse o activar su cuenta.
+
+**UserStatus** -> registra el estado de los usuarios en el sistema. Almacena tanto al usuario como a una cadena que indica su estado en el sistema. Los estados pueden ser, 'ACTIVE', 'RECENTLY_REGISTERED', o 'LOCKED'. 'ACTIVE' indica que se puede usar la cuenta, 'RECENTLY_REGISTERED' indica que la cuenta no se puede usar debido a que el usuario debe activarla, 'LOCKED' se reserva para indicar que la cuenta del usuario ha sido bloqueada por otro usuario.
+
+Por último, cabe destacar que, aunque al autenticarse un usuario se generan tanto un objeto de tipo Token como una variable de sesión, el sistema emplea la variable sesión para comprobar a qué secciones del sistema puede acceder el usuario.
+
