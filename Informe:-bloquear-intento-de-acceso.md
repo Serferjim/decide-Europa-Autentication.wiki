@@ -1,8 +1,8 @@
-1. Instalacion
+##1. Instalacion
 Axes es una forma fácil que provee a django de las herramientas necesarias para controlar los intentos de acceso a a la aplicación para el sistema de login del adminisrador y de los usuarios
 **$ pip install django-axes**
 
-2. Configuracion
+##2. Configuracion
 
 Modificaciones necesarias
 INSTALLED_APPS = (
@@ -16,7 +16,7 @@ AUTHENTICATION_BACKENDS = [
     ...
 ]
 
-3. Problemas de cache
+##3. Problemas de cache
 CACHES = {
     'default': {
         'BACKEND': 'django.core.cache.backends.locmem.LocMemCache',
@@ -26,11 +26,11 @@ CACHES = {
     }
 }
 
-4. Editar settings.py:
+##4. Editar settings.py:
 
 Debemos decir a AXES que use esta cache añadiendo **AXES_CACHE = 'axes_cache'**
 
-5. Personaliza AXES
+##5. Personaliza AXES
 Puedes personalizar el funcionamiento de AXES desde setting.py
 
 AXES_CACHE: El nombre de la caché para los ejes a utilizar. Defecto:'default'
