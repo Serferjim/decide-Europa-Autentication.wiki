@@ -1,6 +1,6 @@
 # Metodología de desarrollo
 ## Gestión de las comunicaciones internas:
-El equipo de trabajo se organizará, a través de la herramienta Trello, gratuita y facilita el uso de tableros Kanban, muy útiles para el desarrollo ágil.
+El equipo de trabajo se organizará, a través de la herramienta de Projects de Github.
 Las reuniones, en caso de no poder ser presenciales, se llevarán a cabo a través de Discord, una herramienta gratuita que permite la comunicación tanto hablada como escrita.
 
 ## Gestión documental:
@@ -13,9 +13,7 @@ Para planificar una reunión se seguirán los siguientes pasos:
 * En caso de no serlo, se realizará mediante el servidor de Discord creado para dicho propósito.
 
 ## Gestión de la planificación:
-Como se mencionó previamente, utilizaremos Trello para la gestión de tareas, ya que es una herramienta gratuita que permite un control del proyecto mediante tableros Kanban de forma sencilla y visual. 
-El tablero Kanban constará de cuatro secciones “//TODO”, “En proceso”, “En revisión”, “Terminado”.
-Las tareas comenzarán en la lista de tareas pendientes. Cuando una tarea comience a ser realizada, pasará a la segunda columna. Una vez terminada, la tarea quedará en revisión, lo que significa que un miembro diferente del equipo asignado por el mánager del equipo que no haya participado en la realización de esa tarea comprobará que está correctamente hecha. Al finalizar dicha revisión la tarea pasará a la lista “terminado”.
+Como se mencionó previamente, utilizaremos la herramienta Projects integrada en GitHub para el control y seguimiento de las Issues del proyecto. Ésta herramienta permite añadir automáticamente las Issues como tareas a un tablero Kanban y moverlas automáticamente cuando se realicen commits sobre ellas o se cierren. El tablero contendrá tres columnas: To do, In Progress y Done. Una Issue sobre la que no se halla empezado a trabajar permanecerá en la columna "To do" hasta que se realice un cambio sobre ella, momento en el cual se pasará a la columna "In Progress". Cuando la Issue esté lista para revisar el mánager del equipo asignará a un tester para que realice las pruebas pertinentes a esa Issue en concreto. Una vez la Issue pase los tests, el responsable de esa Issue escribirá un informe en la wiki del repositorio y él mismo o el mánager del repositorio procederá a cerrar la Issue manualmente.
 
 ## Herramienta y tecnología
 Utilizaremos como entorno de desarrollo integrado (IDE), Pycharm Community Edition 2018, este entorno se basa en el lenguaje Python. La versión que usaremos de Python es la 3.6.6. Si existe algún problema, la alternativa sería VSCode.
