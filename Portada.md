@@ -2,11 +2,11 @@
 ## Grupo 1
 ## ID Opera: 113
 ## Miembros del grupo
-* [Campos Romero, Miguel](https://github.com/mjack3)
-* [Fernández Jiménez, Sergio](https://github.com/Serferjim)
-* [Intriago Ponce, Jhosue Ider](https://github.com/jhointpon)
-* [Lopez Carnicer, Jose Manuel](https://github.com/McAllisterDTur)
-* [Pino Jiménez, Pablo](https://github.com/Pablo-Pino)
+* [Campos Romero, Miguel](https://github.com/mjack3) 4
+* [Fernández Jiménez, Sergio](https://github.com/Serferjim) 5
+* [Intriago Ponce, Jhosue Ider](https://github.com/jhointpon) 5
+* [Lopez Carnicer, Jose Manuel](https://github.com/McAllisterDTur) 5
+* [Pino Jiménez, Pablo](https://github.com/Pablo-Pino) 5
 ## Enlaces de interés
 * [Repositorio](https://github.com/Serferjim/decide-Europa-Autentication)
 * [Informes](https://github.com/Serferjim/decide-Europa-Autentication/wiki/Informes)
