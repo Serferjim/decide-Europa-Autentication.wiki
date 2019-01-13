@@ -8,3 +8,18 @@ Para el despliegue del proyecto en local, debe realizar una copia de todos los a
 
 ADD ./
 
+#Despliegue automático
+
+Para el despliegue automático de docker tanto en local como desde el repositorio, se ha desarrollado un script de python llamado Menú.py
+
+<pre>El siguiente programa no tiene captura de errores, si se equivoca en alguna inserción de datos
+se cerrará el menú y tendrá que empezar desde cero
+------
+Pulse el número de la opción a seleccionar
+0 -&gt; Desplegar el proyecto local
+1 -&gt; Desplegar en docker el proyecto local
+2 -&gt; Desplegar en docker el proyecto de master de Decide-Europa-Autenticación
+3 -&gt; Salir
+</pre>
+
+Dicho simple menú facilita el poder realizar el despliegue y las probar la aplicación de forma rápida y sencilla.
